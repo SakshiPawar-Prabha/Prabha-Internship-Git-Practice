@@ -16,3 +16,4 @@ Day 2 Practical Assignment
 This repository contains my Git and GitHub practical tasks.
 # Git Commands Practice
 This repository is created for Git and GitHub learning.
+Created by Sakshi Pawar as part of the 2026 internship.
